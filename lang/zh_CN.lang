@@ -9180,6 +9180,7 @@ entity.lotr.EthirMan.entityName=埃希尔安都因的 %s
 lotr.faction.ANDUINS_MEN.entity=安都因河谷的人类
 lotr.invasion.DALE_guard.horn=河谷邦壁炉哨卫的战争号角
 lotr.invasion.DALE_guard=河谷邦壁炉哨卫
+lotr.road.Endil=恩迪尔路
 lotr.unit.BlackrootArcher_Horse=黑源河山谷弓箭骑手
 lotr.unit.PinnathGelinArcher_Horse=品那斯盖林弓箭骑手
 tile.lotr:doubleFlower.9.name=花
