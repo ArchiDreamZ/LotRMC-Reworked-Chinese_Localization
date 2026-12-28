@@ -9156,9 +9156,9 @@ tile.lotr:brick8.2.name=雕纹安格玛砖
 tile.lotr:brick8.3.name=苔安格玛砖
 tile.lotr:wallStone5.15.name=苔安格玛砖墙
 tile.lotr:pillar3.10.name=裂纹安格玛柱
-tile.lotr:stairsAngmarBrickMossy.name=苔安格玛楼梯
-tile.lotr:slabSingle17.0.name=裂纹安格玛台阶
-tile.lotr:slabSingle17.1.name=苔安格玛台阶
+tile.lotr:stairsAngmarBrickMossy.name=苔安格玛砖楼梯
+tile.lotr:slabSingle17.0.name=裂纹安格玛砖台阶
+tile.lotr:slabSingle17.1.name=苔安格玛砖台阶
 
 
 
