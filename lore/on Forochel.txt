@@ -1,12 +1,12 @@
 #by Kurunir
 #title:冰湾之地
-#author:{name:lossoth_female}
+#author:一位卡多蓝学者 托格林
 #types:forochel, forodwaith, eriador
 #Especially for the LotrReworked project
 
-这本书写于1350年左右，是在卡多蓝被摧毁之前的第三
-个纪元。作者的命运尚不清楚，他很可能在到达洛斯索斯
-人定居点之前就死了。
+注释：这本书写于1350年左右，是在卡多蓝被摧毁之前
+的第三个纪元。作者的命运尚不清楚，他很可能在到达
+洛斯索斯人定居点之前就死了。
 
 我一直对遥远的北方的神秘土地感兴趣。有些人认为他们
 完全没有生命，那里除了冰和雪什么都没有。然而，这
